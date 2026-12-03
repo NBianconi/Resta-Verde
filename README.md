@@ -1,5 +1,8 @@
 # Resta Verde
 
+**Scarica la versione pronta e leggi la guida: https://www.nbianconi.com/resta-verde/**
+
+
 Tiene lo stato di Microsoft Teams su **Disponibile** (verde) quando non tocchi il computer per qualche minuto.
 Non modifica Teams: simula un'attività invisibile ogni 4 minuti.
 
@@ -27,3 +30,7 @@ Se l'IT ha bloccato PowerShell la finestra si chiude subito e non funziona.
 ## Limiti
 
 Se lo schermo si blocca o il computer va in stop, Teams va comunque in "Assente".
+
+## Supporta il progetto
+
+Resta Verde è gratis. Se ti è utile: [offrimi un caffè](https://buymeacoffee.com/nbianconi) ☕
